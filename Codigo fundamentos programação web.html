@@ -1,0 +1,204 @@
+Codigo fundamentos programação web
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPW - Victor Gabriel Nunes Cruz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+/* Esta é a parte em CSS adicionado no inicio do codigo HTML */
+<style>
+/* Reset básico e configurações globais da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Efeito de rolagem suave ao clicar nos links internos */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #dbdeeb;
+    color: #333;
+}
+
+/* Estilo do Cabeçalho e Menu de Navegação */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: fixed; /* Deixa o menu fixo no topo */
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Centraliza os itens do menu */
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+header nav ul li a:hover {
+    background-color: #555; /* Efeito ao passar o mouse */
+}
+
+/* Estilo do Conteúdo Principal e das Seções */
+main {
+    padding-top: 80px; /* Adiciona espaço para não ficar atrás do cabeçalho fixo */
+}
+
+section {
+    padding: 40px;
+    margin: 0 auto;
+    max-width: 800px;
+    border-bottom: 1px solid #ddd;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Estilo específico para a seção de portfólio */
+.projeto {
+    background-color: #fff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Estilo do Formulário de Contato */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+}
+
+form input, form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+/* Estilo do Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+</style>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h1>Sobre Mim</h1>
+            <p>
+                Olá! Meu nome é Victor Gabriel Nunes Cruz. Tenho 20 anos, sou cristão, faço aniversario dia primeiro de junho, sou de Congonhas-MG, tenho interesse em Estudo da Biblia, Xadrez e Livros de Mitologia, sou um estudante apaixonado por tecnologia e programação. Atualmente, estou cursando Analise e Desenvolvimento de Sistemas na Uninter. Tenho interesse em desenvolvimento web, design de interfaces e experiência do usuário. Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+            </p>
+        </section>
+
+        <section id="formacao">
+            <h2>Formação e Idiomas</h2>
+            <h3>Formação Educacional</h3>
+            <ul>
+                <li>Analise e Desenvolvimento de Sistemas - Uninter (2025 – 2028)</li>
+                <li>Automação industrial - CET Congonhas (2021 - 2023)</li>
+            </ul>
+            <h3>Idiomas</h3>
+            <ul>
+                <li>Ingles - Nível Intermediário</li>
+            </ul>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <p>Abaixo estão alguns dos projetos que desenvolvi durante o curso.</p>
+            <div class="projeto">
+                <h3>Trabalho Fundamentos de Sistemas de Informação</h3>
+                <p>Site programado em HTML, CSS e JAVA</p>
+                <a href="https://victor2281.github.io/index/Trabalho%20FDS.html"> link para meu primeiro site</a>
+            </div>
+        </section>
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Entre em contato comigo através do formulário abaixo.</p>
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+                <button type="submit">Enviar</button>
+                    <script>
+       document.getElementById("botao").onclick = function() {
+        alert("Obrigado por visitar meu site! Entre em contato comigo através do formulário.");
+        }
+    </script>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 - Victor Gabriel Nunes Cruz. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
